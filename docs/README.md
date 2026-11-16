@@ -13,6 +13,6 @@ fathoming: measuring the depth of a format.
 
 ## Ground truth
 
-- Ports: `ssot/ports.env` (canonical: `estate/config/ports.env`)
+- Ports: `ssot/ports.env` (canonical: `Pens/config/ports.env`)
 - Formats are reverse-engineered from real files; verify against live files,
   never prose.

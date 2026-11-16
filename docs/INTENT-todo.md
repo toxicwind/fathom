@@ -1,10 +1,10 @@
 # fathom — INTENT todo (audit 2026-11-01)
 
-The **fathom** pen is the estate's music-production + livecoding surface. This
+The **fathom** pen is the Pens's music-production + livecoding surface. This
 file is the live intent ledger: what exists, what state everything is in, what
 is native vs vendored vs private, and the concrete forward work.
 
-## Estate map
+## Pens map
 
 | product | repo | scope | state | origin |
 |---------|------|-------|-------|--------|
@@ -48,9 +48,9 @@ bridge-stack research. Never let private refs leak into public READMEs.
 
 - [x] `src/platform.ts` + `src/platform.test.ts` (per-OS DAW/VSTi/strudel target)
 - [ ] wire platform→ ableton/VSTi tool dispatch
-- [ ] register fathom-mcp in the estate **Thresher** gateway
+- [ ] register fathom-mcp in the Pens **Thresher** gateway
 
-## Ports (estate SSOT `config/ports.env`)
+## Ports (Pens SSOT `config/ports.env`)
 
 - `ABYSS_PORT=25261` · `STRUDEL_SAMPLER_PORT=55432` · dev workbench `:8088`
 

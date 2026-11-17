@@ -35,3 +35,37 @@ archive/
 .env
 .env.*
 !*.example
+# pensctl audit-gitignore --fix (standard pollution)
+.venv/
+# pensctl audit-gitignore --fix (standard pollution)
+venv/
+# pensctl audit-gitignore --fix (standard pollution)
+node_modules/
+# pensctl audit-gitignore --fix (standard pollution)
+__pycache__/
+# pensctl audit-gitignore --fix (standard pollution)
+dist/
+# pensctl audit-gitignore --fix (standard pollution)
+build/
+# pensctl audit-gitignore --fix (standard pollution)
+.cache/
+# pensctl audit-gitignore --fix (standard pollution)
+target/
+# pensctl audit-gitignore --fix (standard pollution)
+blobs/
+# pensctl audit-gitignore --fix (standard pollution)
+sessions/
+# pensctl audit-gitignore --fix (standard pollution)
+.next/
+# pensctl audit-gitignore --fix (standard pollution)
+.turbo/
+
+# ============================================================
+# PRIVATE ZONES — the boundary (NEVER commit, even if whitelisted)
+# The estate agreement: private RE feeds public clean capability.
+# These are the private-vs-public boundary in the INTENT-todo table.
+# ============================================================
+abyss/            # private RE workspace (Serum 2 deob, cleaver/musicai.dll)
+samples/serum2/   # Serum 2 installer (1.3 GB) — private, never pushed
+records/          # session records — private
+archive/          # archived material — private

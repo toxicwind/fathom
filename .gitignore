@@ -1,71 +1,240 @@
-# .gitignore — Fathom pen.
+# ─────────────────────────────────────────────────────────────────────────
+# .gitignore — pens kitchen-sink standard (canonical, all 22+ pens)
 #
-# Submoduleless by design: product checkouts live under products/ as peer
-# standalone clones and are NEVER tracked by this repo. No gitlinks (mode
-# 160000), no nested .git pollution in the index.
-*
-!.gitignore
-!README.md
-!LICENSE
-!package.json
-!mise.toml
-!AGENTS.md
-!bin/
-!bin/**
-!docs/
-!docs/**
-!products.registry.json
+# Pen-neutral by design: no estate-specific paths. Source dirs (lib/, bin/,
+# packages/, products/, product/) are NEVER ignored. ssot/ IS ignored
+# (2026-12-08): SSOT config is runtime state, credential-adjacent and
+# machine-local — never committed. Credential material is NEVER committed.
+# ─────────────────────────────────────────────────────────────────────────
 
-# Large downloadable sample packs & working assets — REFERENCED-NOT-OWNED.
-# These are re-downloadable binaries (1.7 GB+ across BVKER/Tisoki/XLNTSOUND)
-# kept on disk for the audio products to use; they must never enter git.
-samples/
-records/
-archive/
+# ── Dependencies ────────────────────────────────────────────────────────
+node_modules/
+jspm_packages/
+bower_components/
+web_modules/
+.pnpm-store
+vendor/
+.web_modules/
 
-# Keys & secrets — never commit
+# ── Build output ────────────────────────────────────────────────────────
+dist/
+build/Release
+out/
+.output/
+.nuxt
+.next
+.astro/
+.vite/
+*.tsbuildinfo
+*.tgz
+target/
+zig-out/
+.zig-cache/
+*.o
+*.so
+*.dylib
+*.exe
+*.dll
+*.pdb
+
+# ── Caches ──────────────────────────────────────────────────────────────
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+.turbo/
+.moon/cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.pytype/
+.scout-cache/
+.qdrant-initialized/
+.node_repl_history
+*.lcov
+.coverage
+.coverage.*
+htmlcov/
+.nyc_output
+.grunt
+
+# ── Python ──────────────────────────────────────────────────────────────
+__pycache__/
+*.py[codz]
+*$py.class
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.tox/
+.nox/
+.hypothesis/
+.spyderproject
+.spyproject
+.ropeproject
+.ipynb_checkpoints
+celerybeat-schedule*
+.pixi/*
+!.pixi/config.toml
+__pypackages__/
+
+# ── Env / virtualenvs ───────────────────────────────────────────────────
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.pdm-python
+.pdm-build/
+
+# ── Runtime state ───────────────────────────────────────────────────────
+/data/
+/log/
+/logs/
+/runs/
+/output/
+/tmp/
+/var/
+/coverage/
+.state/
+.jj/
+.smithers/
+.super-ralph/
+.env.local
+*.pid
+*.seed
+*.pid.lock
+*.rdb
+*.aof
+SingletonLock
+SingletonCookie
+.lock
+
+# ── Editor / IDE ────────────────────────────────────────────────────────
+.DS_Store
+.localized
+__MACOSX/
+.AppleDouble
+.LSOverride
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/lantern.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
+!*.code-workspace
+.history/
+*.swp
+*.swo
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+Desktop DB
+Desktop DF
+TheFindByContentFolder
+.VolumeIcon.icns
+.fseventsd/
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.com.apple.timemachine.donotpresent
+.com.apple.timemachine.supported
+.apdisk
+Network Trash Folder
+.AppleDB
+.AppleDesktop
+Temporary Items
+.DocumentRevisions-V100
+.PKInstallSandboxManager
+.PKInstallSandboxManager-SystemSoftware
+.hotfiles.btree
+.vol
+.file
+.disk_label*
+lost+found
+.HFS+ Private Directory Data
+
+# ── Logs ────────────────────────────────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+nohup.out
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ── Databases (runtime, regenerated) ────────────────────────────────────
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+
+# ── Security boundaries — credential material is never committed ────────
+# NOTE: `!.env` must NOT appear here. .env holds secrets.
+.env
+.env.*
+!.env.example
 *.key
 *.pem
 *.p12
 *.pfx
-*.jks
-*.keystore
-*.keyring
-*.secret
-.env
-.env.*
-!*.example
-# pensctl audit-gitignore --fix (standard pollution)
-.venv/
-# pensctl audit-gitignore --fix (standard pollution)
-venv/
-# pensctl audit-gitignore --fix (standard pollution)
-node_modules/
-# pensctl audit-gitignore --fix (standard pollution)
-__pycache__/
-# pensctl audit-gitignore --fix (standard pollution)
-dist/
-# pensctl audit-gitignore --fix (standard pollution)
-build/
-# pensctl audit-gitignore --fix (standard pollution)
-.cache/
-# pensctl audit-gitignore --fix (standard pollution)
-target/
-# pensctl audit-gitignore --fix (standard pollution)
-blobs/
-# pensctl audit-gitignore --fix (standard pollution)
-sessions/
-# pensctl audit-gitignore --fix (standard pollution)
-.next/
-# pensctl audit-gitignore --fix (standard pollution)
-.turbo/
+credentials.json
+auth.json
+auth.json.bak*
+*.token
+id_rsa*
+id_ed25519*
+.secrets
+.secrets.*
+.secrets.bak-*
+.secrets.super-bak-*
+.secrets.json
+.secrets.json.*
+*keys_raw*
+*.crt
+nvapi_audit_summary.json
+config/tau/reports/*.tar.gz
+config/tau/agent/auth.json.bak*
+# SSOT dirs are runtime config/state (credential-adjacent) — never committed.
+ssot/
 
-# ============================================================
-# PRIVATE ZONES — the boundary (NEVER commit, even if whitelisted)
-# The estate agreement: private RE feeds public clean capability.
-# These are the private-vs-public boundary in the INTENT-todo table.
-# ============================================================
-abyss/            # private RE workspace (Serum 2 deob, cleaver/musicai.dll)
-samples/serum2/   # Serum 2 installer (1.3 GB) — private, never pushed
-records/          # session records — private
-archive/          # archived material — private
+# ── Tool / agent scratch ────────────────────────────────────────────────
+.session-ses_*.md
+.agent/tmp/*.bak.*
+*.bak
+*.bak-*
+AGENT.json
+BOOTSTRAP.md
+MEMORY.md
+TOOLS.md
+USER.md
+.config/tau/agent/cache/
+.temp
+.tempCodeRunnerFile.py
+marimo/_static/
+marimo/_lsp/
+__marimo__/
+.streamlit/secrets.toml
+
+# ── SOURCE DIRS — explicitly NOT ignored (must not be eaten by rules above)
+!**/lib/**
+!**/bin/**
+!**/packages/**
+!products/**
+!products/
+!product/**
+!product/
+
+# ── Pen-specific (preserved by pens-rationalize) ──

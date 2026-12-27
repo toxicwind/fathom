@@ -1,45 +1,33 @@
 {
   "products": {
-    "plumb": {
-      "enabled": true,
-      "aliases": []
-    },
-    "trench": {
-      "enabled": true,
-      "aliases": []
-    },
-    "strudel-dev-vite": {
-      "enabled": true,
-      "aliases": []
-    },
-    "strudel-sampler-server-vite": {
-      "enabled": true,
-      "aliases": []
-    },
-    "m3u-toolkit": {
-      "enabled": true,
-      "aliases": []
-    },
-    "linux-serum-synth": {
-      "enabled": true,
+    "binprefs": {
       "aliases": [],
-      "homepage": "https://github.com/zznorthstar/linux-serum-synth"
-    },
-    "strudel-mcp": {
-      "enabled": true,
-      "aliases": []
+      "enabled": true
     },
     "fathom-docs": {
-      "enabled": true,
-      "aliases": []
+      "aliases": [],
+      "enabled": true
     },
     "gzxml-decode": {
-      "enabled": true,
-      "aliases": []
+      "aliases": [],
+      "enabled": true
     },
-    "binprefs": {
+    "linux-serum-synth": {
+      "aliases": [],
       "enabled": true,
-      "aliases": []
+      "homepage": "https://github.com/zznorthstar/linux-serum-synth"
+    },
+    "plumb": {
+      "aliases": [],
+      "enabled": true
+    },
+    "strudel-mcp": {
+      "aliases": [],
+      "enabled": true
+    },
+    "trench": {
+      "aliases": [],
+      "enabled": true
     }
   }
 }

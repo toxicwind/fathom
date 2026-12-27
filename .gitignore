@@ -236,5 +236,13 @@ __marimo__/
 !products/
 !product/**
 !product/
+product/**  # IGNORE ALL product/ contents
+
+# ── Fathom-specific: exclude massive binary dirs ──
+samples/
+.ffs/
+abyss/
+archive/
+records/
 
 # ── Pen-specific (preserved by pens-rationalize) ──

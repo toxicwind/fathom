@@ -1,2 +1,4 @@
-# fathom pitchfork.toml - auto-generated
-# All daemons for fathom products
+# fathom pitchfork.toml - intentionally empty (verified 2026-12-28, oddity-7 residual)
+# No daemons defined in fathom or fathom/product/*; namespace intentionally NOT registered
+# in pitchfork config (~/.config/pitchfork/config.toml / ssot/pitchfork/config.toml).
+# Add [daemons.<name>] here AND register the namespace together if a daemon lands.

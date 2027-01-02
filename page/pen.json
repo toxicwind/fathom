@@ -1,0 +1,25 @@
+{
+  "id": "fathom",
+  "name": "fathom",
+  "hex": "#2dd4bf",
+  "status": "active",
+  "summary": "Deep-water audio pen: synthesis, livecoding, sampling, and analysis tools.",
+  "products": [
+    "binprefs",
+    "dubforge",
+    "fathom-docs",
+    "fathom-vj",
+    "fingerprint-focus-mcp",
+    "gzxml-decode",
+    "hatch-decode",
+    "linux-serum-synth",
+    "minimeters-bridge",
+    "muse-web-bundle-decode",
+    "phantom-forge",
+    "plumb"
+  ],
+  "agents": [],
+  "domains": [
+    "https://cannabis.mildlyawesome.com/"
+  ]
+}
